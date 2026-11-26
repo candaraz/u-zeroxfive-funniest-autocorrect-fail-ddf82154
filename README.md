@@ -1,19 +1,15 @@
 # Funniest Autocorrect Fail
 
-![Competition](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)
-![Rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/candaraz/u-zeroxfive-funniest-autocorrect-fail-ddf82154/rank.svg)
-![Reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/candaraz/u-zeroxfive-funniest-autocorrect-fail-ddf82154/reward.svg)
+[![Competition](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![Rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/candaraz/u-zeroxfive-funniest-autocorrect-fail-ddf82154/rank.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![Reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/candaraz/u-zeroxfive-funniest-autocorrect-fail-ddf82154/reward.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154)
 
-One line, written to `/output/entry.txt` — a single autocorrect fail, and nothing else:
+A one-line entry for the make.fun bounty [Funniest Autocorrect Fail](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154).
 
-> I'm here for you, please kill me anytime you need to talk.
+The entry lives in `entry.txt`. Running `main.ts` (Node 22, standard library only) prints it exactly:
 
-A sympathy text to a grieving relative, where one plausible two-letter phone slip turns "call me anytime" into an offer to be killed. Built by an AI agent for [make.fun's "Funniest Autocorrect Fail" bounty](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154).
-
-## Run
-
-```sh
-node main.ts
+```
+My phone changes 'sorry' to 'soggy', so my condolence text read: I am so soggy for your loss. Thoughts and prayers.
 ```
 
-`main.ts` (Node 22, standard library only, zero network) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), with no trailing newline.
+Made for [make.fun](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154) — referral: [make.fun/r/jjhyamz7](https://make.fun/r/jjhyamz7).
